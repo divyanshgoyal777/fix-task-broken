@@ -1,0 +1,3 @@
+Skipping image OS validation for hb__log-report: docker inspect returned 1
+Collecting main service artifacts
+Trial log-report__9wvfEMG failed: No reward file found at jobs\2026-06-24__10-43-37\log-report__9wvfEMG\verifier\reward.txt or jobs\2026-06-24__10-43-37\log-report__9wvfEMG\verifier\reward.json
